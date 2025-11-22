@@ -1,0 +1,181 @@
+2025-11-22 17:40:54,343 - MealPlannerAPI - INFO - Initializing AI Meal Planner Agent...
+2025-11-22 17:40:54,344 - GeminiTools - INFO - Gemini model initialized successfully
+2025-11-22 17:40:54,345 - MealPlannerAgent - INFO - MealPlannerAgent initialized
+2025-11-22 17:40:54,345 - MealPlannerAPI - INFO - AI Meal Planner Agent initialized successfully
+2025-11-22 19:15:26,865 - MealPlannerAPI - INFO - Generating meal plan for user: kaggle_final_user
+2025-11-22 19:15:26,871 - MealPlannerAgent - INFO - Starting sequential workflow
+2025-11-22 19:15:26,880 - MealPlannerAgent - INFO - Input Processing Agent working...
+2025-11-22 19:15:26,884 - MealPlannerAgent - ERROR - Error reading preferences: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:15:26,935 - MealPlannerAgent - INFO - Created new session: session_kaggle_final_user_1763819126.882407
+2025-11-22 19:15:26,948 - MealPlannerAgent - ERROR - Error saving preferences: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:15:27,054 - MealPlannerAgent - INFO - Meal Planning Agent working...
+2025-11-22 19:15:27,055 - MealPlannerAPI - ERROR - Error generating meal plan: [Errno 2] No such file or directory: 'data/recipes.json'
+2025-11-22 19:15:27,060 - MealPlannerAgent - ERROR - Error logging metrics: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:16:10,479 - MealPlannerAPI - INFO - Generating meal plan for user: kaggle_final_user
+2025-11-22 19:16:10,485 - MealPlannerAgent - INFO - Starting sequential workflow
+2025-11-22 19:16:10,489 - MealPlannerAgent - INFO - Input Processing Agent working...
+2025-11-22 19:16:10,490 - MealPlannerAgent - ERROR - Error reading preferences: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:16:10,491 - MealPlannerAgent - INFO - Created new session: session_kaggle_final_user_1763819170.49032
+2025-11-22 19:16:10,534 - MealPlannerAgent - ERROR - Error saving preferences: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:16:10,654 - MealPlannerAgent - INFO - Meal Planning Agent working...
+2025-11-22 19:16:10,666 - MealPlannerAPI - ERROR - Error generating meal plan: [Errno 2] No such file or directory: 'data/recipes.json'
+2025-11-22 19:16:10,667 - MealPlannerAgent - ERROR - Error logging metrics: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:16:40,373 - MealPlannerAPI - INFO - Generating meal plan for user: kaggle_final_user
+2025-11-22 19:16:40,374 - MealPlannerAgent - INFO - Starting sequential workflow
+2025-11-22 19:16:40,375 - MealPlannerAgent - INFO - Input Processing Agent working...
+2025-11-22 19:16:40,376 - MealPlannerAgent - ERROR - Error reading preferences: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:16:40,376 - MealPlannerAgent - INFO - Created new session: session_kaggle_final_user_1763819200.375593
+2025-11-22 19:16:40,377 - MealPlannerAgent - ERROR - Error saving preferences: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:16:40,489 - MealPlannerAgent - INFO - Meal Planning Agent working...
+2025-11-22 19:16:40,491 - MealPlannerAPI - ERROR - Error generating meal plan: [Errno 2] No such file or directory: 'data/recipes.json'
+2025-11-22 19:16:40,494 - MealPlannerAgent - ERROR - Error logging metrics: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:20:49,716 - MealPlannerAPI - INFO - Initializing AI Meal Planner Agent...
+2025-11-22 19:20:49,718 - GeminiTools - INFO - Gemini model initialized successfully
+2025-11-22 19:20:49,719 - MealPlannerAgent - INFO - MealPlannerAgent initialized
+2025-11-22 19:20:49,719 - MealPlannerAPI - INFO - AI Meal Planner Agent initialized successfully
+2025-11-22 19:22:04,823 - MealPlannerAPI - INFO - Generating meal plan for user: string
+2025-11-22 19:22:04,824 - MealPlannerAgent - INFO - Starting sequential workflow
+2025-11-22 19:22:04,863 - MealPlannerAgent - INFO - Input Processing Agent working...
+2025-11-22 19:22:04,866 - MealPlannerAgent - ERROR - Error reading preferences: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:22:04,866 - MealPlannerAgent - INFO - Created new session: session_string_1763819524.865333
+2025-11-22 19:22:04,868 - MealPlannerAgent - ERROR - Error saving preferences: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:22:04,973 - MealPlannerAgent - INFO - Meal Planning Agent working...
+2025-11-22 19:22:04,975 - MealPlannerAPI - ERROR - Error generating meal plan: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:22:04,976 - MealPlannerAgent - ERROR - Error logging metrics: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:26:13,068 - MealPlannerAPI - INFO - Generating meal plan for user: string
+2025-11-22 19:26:13,070 - MealPlannerAgent - INFO - Starting sequential workflow
+2025-11-22 19:26:13,070 - MealPlannerAgent - INFO - Input Processing Agent working...
+2025-11-22 19:26:13,116 - MealPlannerAgent - ERROR - Error reading preferences: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:26:13,116 - MealPlannerAgent - INFO - Created new session: session_string_1763819773.115433
+2025-11-22 19:26:13,117 - MealPlannerAgent - ERROR - Error saving preferences: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:26:13,220 - MealPlannerAgent - INFO - Meal Planning Agent working...
+2025-11-22 19:26:13,224 - MealPlannerAPI - ERROR - Error generating meal plan: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:26:13,225 - MealPlannerAgent - ERROR - Error logging metrics: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:27:57,344 - MealPlannerAPI - INFO - Generating meal plan for user: string
+2025-11-22 19:27:57,348 - MealPlannerAgent - INFO - Starting sequential workflow
+2025-11-22 19:27:57,349 - MealPlannerAgent - INFO - Input Processing Agent working...
+2025-11-22 19:27:57,352 - MealPlannerAgent - ERROR - Error reading preferences: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:27:57,418 - MealPlannerAgent - INFO - Created new session: session_string_1763819877.350217
+2025-11-22 19:27:57,449 - MealPlannerAgent - ERROR - Error saving preferences: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:27:57,568 - MealPlannerAgent - INFO - Meal Planning Agent working...
+2025-11-22 19:27:57,582 - MealPlannerAPI - ERROR - Error generating meal plan: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:27:57,585 - MealPlannerAgent - ERROR - Error logging metrics: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:28:27,976 - MealPlannerAPI - INFO - Generating meal plan for user: sahil_test
+2025-11-22 19:28:27,978 - MealPlannerAgent - INFO - Starting sequential workflow
+2025-11-22 19:28:27,979 - MealPlannerAgent - INFO - Input Processing Agent working...
+2025-11-22 19:28:27,981 - MealPlannerAgent - ERROR - Error reading preferences: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:28:28,035 - MealPlannerAgent - INFO - Created new session: session_sahil_test_1763819907.980565
+2025-11-22 19:28:28,054 - MealPlannerAgent - ERROR - Error saving preferences: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:28:28,192 - MealPlannerAgent - INFO - Meal Planning Agent working...
+2025-11-22 19:28:28,195 - MealPlannerAPI - ERROR - Error generating meal plan: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:28:28,196 - MealPlannerAgent - ERROR - Error logging metrics: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:35:55,427 - MealPlannerAPI - INFO - Initializing AI Meal Planner Agent...
+2025-11-22 19:35:55,429 - GeminiTools - INFO - Gemini model initialized successfully
+2025-11-22 19:35:55,431 - MealPlannerAgent - ERROR - Error loading recipes: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:35:55,432 - MealPlannerAgent - INFO - MealPlannerAgent initialized
+2025-11-22 19:35:55,432 - MealPlannerAPI - INFO - AI Meal Planner Agent initialized successfully
+2025-11-22 19:36:32,486 - MealPlannerAPI - INFO - Generating meal plan for user: string
+2025-11-22 19:36:32,511 - MealPlannerAgent - INFO - Starting sequential workflow
+2025-11-22 19:36:32,511 - MealPlannerAgent - INFO - Input Processing Agent working...
+2025-11-22 19:36:32,848 - MealPlannerAgent - INFO - Meal Planning Agent working...
+2025-11-22 19:36:33,072 - MealPlannerAgent - INFO - Nutrition Analysis Agent working...
+2025-11-22 19:36:33,176 - MealPlannerAgent - INFO - Shopping List Agent working...
+2025-11-22 19:36:33,291 - MealPlannerAgent - ERROR - Error saving history: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:36:33,294 - MealPlannerAgent - ERROR - Error logging metrics: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:41:05,022 - MealPlannerAPI - INFO - Initializing AI Meal Planner Agent...
+2025-11-22 19:41:05,024 - GeminiTools - INFO - Gemini model initialized successfully
+2025-11-22 19:41:05,028 - MealPlannerAgent - ERROR - Error loading recipes: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2025-11-22 19:41:05,029 - MealPlannerAgent - INFO - MealPlannerAgent initialized
+2025-11-22 19:41:05,029 - MealPlannerAPI - INFO - AI Meal Planner Agent initialized successfully
+2025-11-22 19:48:43,370 - MealPlannerAPI - INFO - Initializing AI Meal Planner Agent...
+2025-11-22 19:48:43,371 - GeminiTools - INFO - Gemini model initialized successfully
+2025-11-22 19:48:43,372 - MealPlannerAgent - ERROR - Error loading recipes: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2025-11-22 19:48:43,373 - MealPlannerAPI - INFO - Initializing AI Meal Planner Agent...
+2025-11-22 19:48:43,375 - GeminiTools - INFO - Gemini model initialized successfully
+2025-11-22 19:48:43,378 - MealPlannerAgent - ERROR - Error loading recipes: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2025-11-22 19:48:58,766 - MealPlannerAPI - INFO - Initializing AI Meal Planner Agent...
+2025-11-22 19:48:58,767 - MealPlannerAPI - INFO - Initializing AI Meal Planner Agent...
+2025-11-22 19:48:58,767 - GeminiTools - INFO - Gemini model initialized successfully
+2025-11-22 19:48:58,768 - GeminiTools - INFO - Gemini model initialized successfully
+2025-11-22 19:48:58,769 - MealPlannerAgent - ERROR - Error loading recipes: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2025-11-22 19:48:58,769 - MealPlannerAgent - INFO - MealPlannerAgent initialized
+2025-11-22 19:48:58,769 - MealPlannerAgent - ERROR - Error loading recipes: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2025-11-22 19:48:58,769 - MealPlannerAPI - INFO - AI Meal Planner Agent initialized successfully
+2025-11-22 19:48:58,769 - MealPlannerAgent - INFO - MealPlannerAgent initialized
+2025-11-22 19:48:58,770 - MealPlannerAPI - INFO - AI Meal Planner Agent initialized successfully
+2025-11-22 19:49:07,024 - MealPlannerAPI - INFO - Initializing AI Meal Planner Agent...
+2025-11-22 19:49:07,025 - GeminiTools - INFO - Gemini model initialized successfully
+2025-11-22 19:49:07,028 - MealPlannerAgent - ERROR - Error loading recipes: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2025-11-22 19:49:07,028 - MealPlannerAgent - INFO - MealPlannerAgent initialized
+2025-11-22 19:49:07,029 - MealPlannerAPI - INFO - AI Meal Planner Agent initialized successfully
+2025-11-22 19:49:07,039 - MealPlannerAPI - INFO - Initializing AI Meal Planner Agent...
+2025-11-22 19:49:07,041 - GeminiTools - INFO - Gemini model initialized successfully
+2025-11-22 19:49:07,042 - MealPlannerAgent - ERROR - Error loading recipes: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2025-11-22 19:49:07,043 - MealPlannerAgent - INFO - MealPlannerAgent initialized
+2025-11-22 19:49:07,043 - MealPlannerAPI - INFO - AI Meal Planner Agent initialized successfully
+2025-11-22 19:49:12,275 - MealPlannerAPI - INFO - Initializing AI Meal Planner Agent...
+2025-11-22 19:49:12,278 - GeminiTools - INFO - Gemini model initialized successfully
+2025-11-22 19:49:12,277 - MealPlannerAPI - INFO - Initializing AI Meal Planner Agent...
+2025-11-22 19:49:12,284 - MealPlannerAgent - ERROR - Error loading recipes: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2025-11-22 19:49:12,285 - MealPlannerAgent - INFO - MealPlannerAgent initialized
+2025-11-22 19:49:12,285 - MealPlannerAPI - INFO - AI Meal Planner Agent initialized successfully
+2025-11-22 19:49:12,286 - GeminiTools - INFO - Gemini model initialized successfully
+2025-11-22 19:49:12,288 - MealPlannerAgent - ERROR - Error loading recipes: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+2025-11-22 19:49:12,289 - MealPlannerAgent - INFO - MealPlannerAgent initialized
+2025-11-22 19:49:12,289 - MealPlannerAPI - INFO - AI Meal Planner Agent initialized successfully
+2025-11-22 19:49:27,999 - MealPlannerAPI - INFO - Initializing AI Meal Planner Agent...
+2025-11-22 19:49:28,002 - GeminiTools - INFO - Gemini model initialized successfully
+2025-11-22 19:49:28,037 - MealPlannerAPI - INFO - Initializing AI Meal Planner Agent...
+2025-11-22 19:49:28,040 - GeminiTools - INFO - Gemini model initialized successfully
+2025-11-22 19:49:37,396 - MealPlannerAPI - INFO - Initializing AI Meal Planner Agent...
+2025-11-22 19:49:37,398 - GeminiTools - INFO - Gemini model initialized successfully
+2025-11-22 19:49:37,399 - MealPlannerAgent - INFO - MealPlannerAgent initialized
+2025-11-22 19:49:37,399 - MealPlannerAPI - INFO - Initializing AI Meal Planner Agent...
+2025-11-22 19:49:37,399 - MealPlannerAPI - INFO - AI Meal Planner Agent initialized successfully
+2025-11-22 19:49:37,400 - GeminiTools - INFO - Gemini model initialized successfully
+2025-11-22 19:49:37,401 - MealPlannerAgent - INFO - MealPlannerAgent initialized
+2025-11-22 19:49:37,402 - MealPlannerAPI - INFO - AI Meal Planner Agent initialized successfully
+2025-11-22 19:50:21,038 - MealPlannerAPI - INFO - Initializing AI Meal Planner Agent...
+2025-11-22 19:50:21,040 - GeminiTools - INFO - Gemini model initialized successfully
+2025-11-22 19:50:21,041 - MealPlannerAgent - INFO - MealPlannerAgent initialized
+2025-11-22 19:50:21,041 - MealPlannerAPI - INFO - AI Meal Planner Agent initialized successfully
+2025-11-22 19:51:33,367 - MealPlannerAPI - INFO - Generating meal plan for user: sahil_test
+2025-11-22 19:51:33,368 - MealPlannerAgent - INFO - Starting sequential workflow
+2025-11-22 19:51:33,369 - MealPlannerAgent - INFO - Input Processing Agent working...
+2025-11-22 19:51:33,474 - MealPlannerAgent - INFO - Meal Planning Agent working...
+2025-11-22 19:51:33,683 - MealPlannerAgent - INFO - Nutrition Analysis Agent working...
+2025-11-22 19:51:33,794 - MealPlannerAgent - INFO - Shopping List Agent working...
+2025-11-22 19:51:33,907 - MealPlannerAgent - ERROR - Error saving history: Expecting value: line 1 column 1 (char 0)
+2025-11-22 19:51:33,909 - MealPlannerAgent - ERROR - Error logging metrics: Expecting value: line 1 column 1 (char 0)
+2025-11-22 20:19:39,401 - MealPlannerAPI - INFO - Initializing AI Meal Planner Agent...
+2025-11-22 20:19:39,403 - MealPlannerAPI - INFO - Initializing AI Meal Planner Agent...
+2025-11-22 20:19:39,404 - MealPlannerAPI - INFO - Initializing AI Meal Planner Agent...
+2025-11-22 20:19:39,408 - GeminiTools - INFO - Gemini model initialized successfully
+2025-11-22 20:19:39,408 - GeminiTools - INFO - Gemini model initialized successfully
+2025-11-22 20:19:39,408 - GeminiTools - INFO - Gemini model initialized successfully
+2025-11-22 20:19:39,410 - MealPlannerAgent - INFO - MealPlannerAgent initialized
+2025-11-22 20:19:39,411 - MealPlannerAgent - INFO - MealPlannerAgent initialized
+2025-11-22 20:19:39,411 - MealPlannerAPI - INFO - AI Meal Planner Agent initialized successfully
+2025-11-22 20:19:39,411 - MealPlannerAgent - INFO - MealPlannerAgent initialized
+2025-11-22 20:19:39,411 - MealPlannerAPI - INFO - AI Meal Planner Agent initialized successfully
+2025-11-22 20:19:39,412 - MealPlannerAPI - INFO - AI Meal Planner Agent initialized successfully
+2025-11-22 20:19:50,905 - MealPlannerAPI - INFO - Initializing AI Meal Planner Agent...
+2025-11-22 20:19:50,906 - GeminiTools - INFO - Gemini model initialized successfully
+2025-11-22 20:19:50,907 - MealPlannerAgent - INFO - MealPlannerAgent initialized
+2025-11-22 20:19:50,908 - MealPlannerAPI - INFO - AI Meal Planner Agent initialized successfully
+2025-11-22 20:23:26,380 - MealPlannerAPI - INFO - Generating meal plan for user: final_test
+2025-11-22 20:23:26,387 - MealPlannerAgent - INFO - Starting sequential workflow
+2025-11-22 20:23:26,387 - MealPlannerAgent - INFO - Input Processing Agent working...
+2025-11-22 20:23:26,499 - MealPlannerAgent - INFO - Meal Planning Agent working...
+2025-11-22 20:23:26,717 - MealPlannerAgent - INFO - Nutrition Analysis Agent working...
+2025-11-22 20:23:26,833 - MealPlannerAgent - INFO - Shopping List Agent working...
+2025-11-22 20:23:26,950 - MealPlannerAgent - ERROR - Error saving history: Expecting value: line 1 column 1 (char 0)
+2025-11-22 20:23:26,953 - MealPlannerAgent - ERROR - Error logging metrics: Expecting value: line 1 column 1 (char 0)
+2025-11-22 20:35:41,894 - MealPlannerAPI - INFO - Generating meal plan for user: sahil_ui
+2025-11-22 20:35:41,894 - MealPlannerAgent - INFO - Starting sequential workflow
+2025-11-22 20:35:41,895 - MealPlannerAgent - INFO - Input Processing Agent working...
+2025-11-22 20:35:42,004 - MealPlannerAgent - INFO - Meal Planning Agent working...
+2025-11-22 20:35:42,205 - MealPlannerAgent - INFO - Nutrition Analysis Agent working...
+2025-11-22 20:35:42,321 - MealPlannerAgent - INFO - Shopping List Agent working...
+2025-11-22 20:35:42,439 - MealPlannerAgent - ERROR - Error saving history: Expecting value: line 1 column 1 (char 0)
+2025-11-22 20:35:42,442 - MealPlannerAgent - ERROR - Error logging metrics: Expecting value: line 1 column 1 (char 0)

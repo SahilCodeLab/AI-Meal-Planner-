@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Meal Planner - Kaggle Capstone</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e1e1e1;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 8px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: transform 0.2s;
+            width: 100%;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+
+        .meal-plan {
+            display: none;
+        }
+
+        .day-card {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-left: 5px solid #667eea;
+        }
+
+        .day-header {
+            font-size: 1.5rem;
+            color: #333;
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .meal {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .meal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .meal-name {
+            font-weight: 600;
+            color: #333;
+        }
+
+        .meal-calories {
+            background: #667eea;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+        }
+
+        .meal-details {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .shopping-list {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        .shopping-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #e1e1e1;
+        }
+
+        .shopping-item:last-child {
+            border-bottom: none;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 20px;
+            display: none;
+        }
+
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 10px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .error {
+            background: #ffebee;
+            color: #c62828;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            display: none;
+        }
+
+        .success {
+            background: #e8f5e8;
+            color: #2e7d32;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🍽️ AI Meal Planner</h1>
+            <p>Your Personal Nutrition Assistant - Powered by AI Agents</p>
+        </div>
+
+        <div class="card">
+            <h2>Create Your Meal Plan</h2>
+            <form id="mealForm">
+                <div class="form-group">
+                    <label for="userId">User ID</label>
+                    <input type="text" id="userId" value="sahil_ui" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="dietType">Diet Type</label>
+                    <select id="dietType" required>
+                        <option value="vegetarian">Vegetarian</option>
+                        <option value="non-vegetarian">Non-Vegetarian</option>
+                        <option value="mixed">Mixed</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="calorieTarget">Daily Calorie Target</label>
+                    <input type="number" id="calorieTarget" value="2000" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="goals">Fitness Goals</label>
+                    <select id="goals" required>
+                        <option value="weight_loss">Weight Loss</option>
+                        <option value="muscle_building">Muscle Building</option>
+                        <option value="maintenance">Maintenance</option>
+                        <option value="general_health">General Health</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="allergies">Allergies (comma separated)</label>
+                    <input type="text" id="allergies" placeholder="nuts, dairy, etc.">
+                </div>
+
+                <div class="form-group">
+                    <label for="cuisinePreference">Cuisine Preference</label>
+                    <select id="cuisinePreference">
+                        <option value="indian">Indian</option>
+                        <option value="any">Any</option>
+                        <option value="continental">Continental</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn">Generate Meal Plan 🚀</button>
+            </form>
+        </div>
+
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>AI Agents are generating your personalized meal plan...</p>
+        </div>
+
+        <div class="error" id="error"></div>
+        <div class="success" id="success"></div>
+
+        <div class="meal-plan" id="mealPlan">
+            <div class="card">
+                <h2>Your Weekly Meal Plan</h2>
+                <div id="weeklyPlan"></div>
+                
+                <div class="shopping-list">
+                    <h3>🛒 Shopping List</h3>
+                    <div id="shoppingItems"></div>
+                </div>
+
+                <div class="nutrition-summary">
+                    <h3>📊 Nutrition Summary</h3>
+                    <div id="nutritionInfo"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('mealForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const loading = document.getElementById('loading');
+            const error = document.getElementById('error');
+            const success = document.getElementById('success');
+            const mealPlan = document.getElementById('mealPlan');
+            
+            // Show loading, hide others
+            loading.style.display = 'block';
+            error.style.display = 'none';
+            success.style.display = 'none';
+            mealPlan.style.display = 'none';
+
+            const formData = {
+                user_id: document.getElementById('userId').value,
+                preferences: {
+                    diet_type: document.getElementById('dietType').value,
+                    calorie_target: parseInt(document.getElementById('calorieTarget').value),
+                    allergies: document.getElementById('allergies').value.split(',').map(a => a.trim()).filter(a => a),
+                    cuisine_preference: document.getElementById('cuisinePreference').value,
+                    goals: [document.getElementById('goals').value],
+                    restrictions: []
+                },
+                use_ai_analysis: true
+            };
+
+            try {
+                const response = await fetch('http://localhost:8000/api/meal-plan/generate', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(formData)
+                });
+
+                const data = await response.json();
+
+                if (!response.ok) {
+                    throw new Error(data.detail || 'Something went wrong');
+                }
+
+                // Display results
+                displayMealPlan(data);
+                loading.style.display = 'none';
+                success.style.display = 'block';
+                success.textContent = '✅ Meal plan generated successfully!';
+                mealPlan.style.display = 'block';
+
+            } catch (err) {
+                loading.style.display = 'none';
+                error.style.display = 'block';
+                error.textContent = '❌ Error: ' + err.message;
+            }
+        });
+
+        function displayMealPlan(data) {
+            const weeklyPlan = document.getElementById('weeklyPlan');
+            const shoppingItems = document.getElementById('shoppingItems');
+            const nutritionInfo = document.getElementById('nutritionInfo');
+
+            // Display weekly plan
+            weeklyPlan.innerHTML = '';
+            for (const [day, plan] of Object.entries(data.meal_plan)) {
+                const dayCard = document.createElement('div');
+                dayCard.className = 'day-card';
+                
+                let mealsHTML = '';
+                for (const [mealType, recipe] of Object.entries(plan.meals)) {
+                    mealsHTML += `
+                        <div class="meal">
+                            <div class="meal-header">
+                                <span class="meal-name">${mealType.charAt(0).toUpperCase() + mealType.slice(1)}: ${recipe.name}</span>
+                                <span class="meal-calories">${recipe.calories} cal</span>
+                            </div>
+                            <div class="meal-details">
+                                <div>⏱️ Prep: ${recipe.prep_time} mins</div>
+                                <div>🥚 Protein: ${recipe.protein}g | 🌾 Carbs: ${recipe.carbs}g | 🥑 Fat: ${recipe.fat}g</div>
+                            </div>
+                        </div>
+                    `;
+                }
+
+                dayCard.innerHTML = `
+                    <div class="day-header">
+                        <span>${day}</span>
+                        <span>Total: ${plan.total_calories} calories</span>
+                    </div>
+                    ${mealsHTML}
+                `;
+                weeklyPlan.appendChild(dayCard);
+            }
+
+            // Display shopping list
+            shoppingItems.innerHTML = '';
+            for (const [item, quantity] of Object.entries(data.shopping_list)) {
+                const itemElement = document.createElement('div');
+                itemElement.className = 'shopping-item';
+                itemElement.innerHTML = `
+                    <span>${item.charAt(0).toUpperCase() + item.slice(1)}</span>
+                    <span>${quantity}</span>
+                `;
+                shoppingItems.appendChild(itemElement);
+            }
+
+            // Display nutrition info
+            const nutrition = data.analysis;
+            nutritionInfo.innerHTML = `
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 15px;">
+                    <div style="background: white; padding: 15px; border-radius: 8px; text-align: center;">
+                        <div style="font-size: 1.5rem; color: #667eea; font-weight: bold;">${Math.round(nutrition.avg_daily_calories)}</div>
+                        <div style="color: #666;">Avg Daily Calories</div>
+                    </div>
+                    <div style="background: white; padding: 15px; border-radius: 8px; text-align: center;">
+                        <div style="font-size: 1.5rem; color: #667eea; font-weight: bold;">${Math.round(nutrition.avg_daily_protein)}g</div>
+                        <div style="color: #666;">Avg Daily Protein</div>
+                    </div>
+                    <div style="background: white; padding: 15px; border-radius: 8px; text-align: center;">
+                        <div style="font-size: 1.5rem; color: #667eea; font-weight: bold;">${nutrition.total_meals}</div>
+                        <div style="color: #666;">Total Meals</div>
+                    </div>
+                </div>
+            `;
+        }
+    </script>
+</body>
+</html>

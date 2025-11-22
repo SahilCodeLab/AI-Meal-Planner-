@@ -1,0 +1,38 @@
+[
+  {
+    "user_id": "string",
+    "event_type": "plan_generated",
+    "data": {
+      "execution_time": 0.783289,
+      "plan_size": 7
+    },
+    "timestamp": "2025-11-22T19:36:33.351832"
+  },
+  {
+    "user_id": "sahil_test",
+    "event_type": "plan_generated",
+    "data": {
+      "execution_time": 0.539844,
+      "plan_size": 7
+    },
+    "timestamp": "2025-11-22T19:51:33.921627"
+  },
+  {
+    "user_id": "final_test",
+    "event_type": "plan_generated",
+    "data": {
+      "execution_time": 0.56514,
+      "plan_size": 7
+    },
+    "timestamp": "2025-11-22T20:23:26.965548"
+  },
+  {
+    "user_id": "sahil_ui",
+    "event_type": "plan_generated",
+    "data": {
+      "execution_time": 0.54627,
+      "plan_size": 7
+    },
+    "timestamp": "2025-11-22T20:35:42.448367"
+  }
+]
