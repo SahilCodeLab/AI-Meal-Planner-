@@ -5,6 +5,8 @@ Cloud-ready with REST API endpoints
 
 from fastapi import FastAPI, HTTPException, BackgroundTasks
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
+from fastapi.responses import FileResponse
 from pydantic import BaseModel
 from typing import Dict, List, Optional
 import uvicorn
@@ -42,6 +44,9 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+# ✅ ADD THIS FOR UI - Static files setup
+app.mount("/static", StaticFiles(directory="templates"), name="static")
 
 # Global instances
 meal_agent = None
@@ -96,15 +101,21 @@ async def startup_event():
     except Exception as e:
         logger.error(f"Error during startup: {e}")
 
+# ✅ UPDATED ROOT ENDPOINT - Now serves UI
 @app.get("/")
 async def root():
-    """Root endpoint with API information"""
-    return {
-        "message": "AI Meal Planner Agent API",
-        "version": "1.0.0",
-        "status": "running",
-        "timestamp": datetime.now().isoformat()
-    }
+    """Serve the UI interface"""
+    return FileResponse("templates/index.html")
+
+@app.get("/ui")
+async def serve_ui():
+    """Serve UI interface"""
+    return FileResponse("templates/index.html")
+
+@app.get("/home")
+async def serve_home():
+    """Serve home page"""
+    return FileResponse("templates/index.html")
 
 @app.get("/health")
 async def health_check():
